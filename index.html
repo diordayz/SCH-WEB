@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Say Coffee House</title>
-<meta name="claude:search" content="Landing page for Say Coffee House, a Vietnamese cafe in St. Petersburg, Florida. A board-formed concrete wall hero with a big iced coffee, the words Say Cà Phê, hours and an order button, followed by a menu, an about section, visiting info and a footer. Looks like a modern minimalist cafe website.">
+<meta name="claude:search" content="Landing page for Say Coffee House, a Vietnamese cafe in St. Petersburg, Florida. A grey concrete-textured hero with a big iced coffee, the words Say Cà Phê, hours and an order button, followed by a menu, an about section, visiting info and a footer. Looks like a modern minimalist cafe website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -17,8 +17,8 @@
    LAYOUT 3-column hero (words / glass / words), then menu, about, visit, footer */
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#a1998c,#2a2927);
-  --bg2:light-dark(#978f83,#222120);
+  --bg:light-dark(#9b9a9b,#2a2927);
+  --bg2:light-dark(#8e8d8e,#222120);
   --ink:light-dark(#121212,#efece6);
   --soft:light-dark(#2d2c2b,#c9c5bd);
   --green:#2f3b2b;--green-hi:#3e4d39;--logo:light-dark(#12482f,#7fb594);
@@ -49,7 +49,7 @@ nav a{font-size:clamp(16px,1.5vw,21px);font-weight:500;text-decoration:none;padd
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
 
 /* hero */
-.hero{min-height:100svh;display:flex;flex-direction:column;color-scheme:light;background:#a1998c url(assets/concrete.webp) center/cover no-repeat}
+.hero{min-height:100svh;display:flex;flex-direction:column;color-scheme:light;background:#868586 url(assets/hero-bg.webp) center/cover no-repeat}
 .hero.concrete::before,.hero.concrete::after{display:none}
 .stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:auto auto 1fr;padding:0 max(4vw,16px) clamp(24px,5vh,64px);align-items:start;max-width:1600px;margin:0 auto;width:100%}
 .say{grid-column:1;grid-row:1;justify-self:end;margin:clamp(30px,8vh,90px) -0.12em 0 0;font:900 clamp(64px,8.4vw,128px)/.85 Inter,sans-serif;letter-spacing:-.045em;position:relative;z-index:1}
@@ -208,7 +208,7 @@ footer a{text-decoration:none;padding:8px 0;display:inline-block}footer a:hover{
 </section>
 </main>
 
-<footer class="concrete" style="color-scheme:light;background:#a1998c url(assets/concrete.webp) center/cover;color:var(--ink)">
+<footer class="concrete" style="color-scheme:light;background:#868586 url(assets/hero-bg.webp) center/cover;color:var(--ink)">
   <div class="brand"><img class="logo" src="assets/logo.png" alt="" width="66" height="84" style="width:34px">Say Coffee House</div>
   <ul>
     <li><a href="#menu">Menu</a></li>
