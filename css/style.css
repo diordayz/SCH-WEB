@@ -47,7 +47,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .caphe{grid-column:3;grid-row:2;margin:clamp(-40px,-2vh,0px) 0 0 -0.3em;font:italic 400 clamp(72px,8.4vw,128px)/1 "Crimson Text",Georgia,serif;letter-spacing:-.03em;position:relative}
 .caphe span{display:block;position:relative;z-index:3}.caphe span:first-child{z-index:1;margin-left:.24em}.caphe span+span{padding-left:.4em}
 .pitch{grid-column:3;grid-row:3;align-self:end;justify-self:end;text-align:right;max-width:520px}
-.pitch p{margin:0 0 22px;font-weight:800;font-size:clamp(16px,1.31vw,20px);line-height:1;letter-spacing:.07em;color:rgba(0,0,0,.65)}
+.pitch p{display:flex;flex-direction:column;justify-content:flex-end;width:min(519px,100%);min-height:85px;margin:0 0 22px auto;text-align:right;font-family:Inter,sans-serif;font-size:20px;font-style:normal;font-weight:800;line-height:100%;letter-spacing:1.4px;color:rgba(0,0,0,.65)}
 .ctas{display:flex;gap:clamp(20px,2.4vw,36px);align-items:center;justify-content:flex-end;flex-wrap:wrap}
 .link{font-weight:800;font-size:16px;letter-spacing:.04em;text-underline-offset:4px;padding:10px 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:57px;min-width:217px;padding:15px 24px;background:var(--green);color:#fff5e0;text-decoration:none;font-weight:600;font-size:16px;line-height:20px;border-radius:3px;box-shadow:inset 8px 4px 11.4px 3px rgba(0,0,0,.3);transition:background .2s}
@@ -112,6 +112,7 @@ footer a{text-decoration:none;padding:8px 0;display:inline-block}footer a:hover{
   .glass{grid-column:1/-1;grid-row:3;justify-self:center;margin:-40px 0 0}
   .glass img{height:min(440px,62vh)}
   .pitch{grid-column:1/-1;grid-row:4;justify-self:stretch;text-align:left;margin-top:28px}
+  .pitch p{text-align:left;margin-left:0;min-height:0;font-size:18px}
   .ctas{justify-content:flex-start}
   .info{grid-column:1/-1;grid-row:5;padding:28px 0 0}
   .cols,.about .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
