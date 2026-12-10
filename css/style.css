@@ -119,3 +119,4 @@ footer a{text-decoration:none;padding:8px 0;display:inline-block}footer a:hover{
   .photo{aspect-ratio:4/3}
 }
 .hero{--ink:#000;--soft:#000;color:#000}
+@media (min-width:1001px){.pitch p{position:relative;right:2.1vw;margin-bottom:max(16px,calc(25.7vh - 97px))}}
