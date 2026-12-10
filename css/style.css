@@ -34,7 +34,7 @@ img{display:block;max-width:100%}
 .logo{width:clamp(48px,6.6vw,100px);margin:-10px 0 calc(-1 * clamp(0px,2.2vw,34px));height:auto;filter:var(--logo-f,none)}
 .wordmark{font-weight:800;font-size:20px;letter-spacing:-.035em;text-decoration:none;white-space:nowrap}
 nav ul{display:flex;justify-content:flex-end;gap:clamp(16px,3vw,44px);list-style:none;margin:0;padding:0}
-nav a{font-size:clamp(16px,1.575vw,24px);font-weight:500;letter-spacing:.02em;color:#151515;text-decoration:none;padding:10px 0;display:inline-block}
+nav a{font-size:clamp(16px,1.575vw,24px);font-weight:500;letter-spacing:.02em;color:#000;text-decoration:none;padding:10px 0;display:inline-block}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
 
 /* hero */
@@ -47,13 +47,13 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .caphe{grid-column:3;grid-row:2;margin:clamp(-40px,-2vh,0px) 0 0 -0.3em;font:italic 400 clamp(72px,8.4vw,128px)/1 "Crimson Text",Georgia,serif;letter-spacing:-.03em;position:relative}
 .caphe span{display:block;position:relative;z-index:3}.caphe span:first-child{z-index:1;margin-left:.24em}.caphe span+span{padding-left:.4em}
 .pitch{grid-column:3;grid-row:3;align-self:end;justify-self:end;text-align:right;max-width:520px}
-.pitch p{margin:0 0 22px;font-weight:800;font-size:clamp(16px,1.31vw,20px);line-height:1;letter-spacing:.07em;color:rgba(0,0,0,.65)}
+.pitch p{margin:0 0 22px;font-weight:800;font-size:clamp(16px,1.31vw,20px);line-height:1;letter-spacing:.07em;color:#000}
 .ctas{display:flex;gap:clamp(20px,2.4vw,36px);align-items:center;justify-content:flex-end;flex-wrap:wrap}
 .link{font-weight:800;font-size:16px;letter-spacing:.04em;text-underline-offset:4px;padding:10px 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:57px;min-width:217px;padding:15px 24px;background:var(--green);color:#fff5e0;text-decoration:none;font-weight:600;font-size:16px;line-height:20px;border-radius:3px;box-shadow:inset 8px 4px 11.4px 3px rgba(0,0,0,.3);transition:background .2s}
 .btn:hover{background:var(--green-hi)}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--logo);outline-offset:3px}
-.info{grid-column:1;grid-row:3;align-self:end;font-weight:800;font-size:clamp(16px,1.31vw,20px);letter-spacing:.056em;line-height:1;color:rgba(0,0,0,.65);padding-left:clamp(0px,2vw,36px);font-style:normal}
+.info{grid-column:1;grid-row:3;align-self:end;font-weight:800;font-size:clamp(16px,1.31vw,20px);letter-spacing:.056em;line-height:1;color:#000;padding-left:clamp(0px,2vw,36px);font-style:normal}
 .info u{text-underline-offset:4px;display:inline-block;margin-bottom:20px}
 
 /* bands below the hero */
@@ -118,3 +118,4 @@ footer a{text-decoration:none;padding:8px 0;display:inline-block}footer a:hover{
   .cols,.about .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
   .photo{aspect-ratio:4/3}
 }
+.hero{--ink:#000;--soft:#000;color:#000}
