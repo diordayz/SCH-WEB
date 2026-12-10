@@ -119,4 +119,4 @@ footer a{text-decoration:none;padding:8px 0;display:inline-block}footer a:hover{
   .photo{aspect-ratio:4/3}
 }
 .hero{--ink:#000;--soft:#000;color:#000}
-.pitch .link{color:rgba(0,0,0,.65)}
+.pitch .link{color:rgba(0,0,0,.65);font-size:15px}
