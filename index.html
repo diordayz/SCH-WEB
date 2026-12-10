@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Say Coffee House</title>
+<meta name="claude:search" content="Landing page for Say Coffee House, a Vietnamese cafe in St. Petersburg, Florida. A grey concrete-textured hero with a big iced coffee, the words Say Cà Phê, hours and an order button, followed by a menu, an about section, visiting info and a footer. Looks like a modern minimalist cafe website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=Crimson+Text:ital@1&display=swap" rel="stylesheet">
+<style>
+/* VOICE  quiet, confident neighbourhood cafe; few words, lots of concrete
+   IDEA   the hero is a poster pasted on a poured-concrete wall
+   PICTURE one tall glass of cà phê sữa đá, cut out, casting a soft shadow
+   COLOUR concrete grey ground, near-black ink, deep bottle green accent
+   TYPE   Inter Black for SAY, Instrument Serif italic for CÀ PHÊ, Inter for text
+   LAYOUT 3-column hero (words / glass / words), then menu, about, visit, footer */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#9b9a9b,#2a2927);
+  --bg2:light-dark(#8e8d8e,#222120);
+  --ink:light-dark(#121212,#efece6);
+  --soft:light-dark(#2d2c2b,#c9c5bd);
+  --green:#2f3b2a;--green-hi:#3e4d39;--logo:light-dark(#12482f,#7fb594);
+  --line:light-dark(rgba(0,0,0,.18),rgba(255,255,255,.16));
+  --grain:.55;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+
+/* concrete texture: fine grain + soft mottling, all SVG noise */
+.concrete{position:relative;isolation:isolate}
+.concrete::before,.concrete::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.concrete::before{opacity:var(--grain);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.concrete::after{opacity:.26;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.02' numOctaves='5' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.6 0 0 0 -.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E")}
+:root[data-theme=dark] .concrete::after{opacity:.12}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .concrete::after{opacity:.12}}
+
+/* header */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:14px max(4vw,16px);position:relative;z-index:3}
+.logo{width:clamp(48px,6.6vw,100px);margin:-10px 0 calc(-1 * clamp(0px,2.2vw,34px));height:auto;filter:var(--logo-f,none)}
+.wordmark{font-weight:800;font-size:20px;text-decoration:none;white-space:nowrap}
+nav ul{display:flex;justify-content:flex-end;gap:clamp(16px,3vw,44px);list-style:none;margin:0;padding:0}
+nav a{font-size:clamp(16px,1.575vw,24px);font-weight:500;letter-spacing:.02em;color:#151515;text-decoration:none;padding:10px 0;display:inline-block}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;color-scheme:light;background:#868586 url(assets/hero-bg.webp) center/cover no-repeat}
+.hero.concrete::before,.hero.concrete::after{display:none}
+.stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:auto auto 1fr;padding:0 max(4vw,16px) clamp(24px,5vh,64px);align-items:start;max-width:1600px;margin:0 auto;width:100%}
+.say{grid-column:1;grid-row:1;justify-self:end;margin:clamp(30px,8vh,90px) -0.12em 0 0;font:800 clamp(64px,8.53vw,130px)/.77 Inter,sans-serif;letter-spacing:-.02em;text-shadow:0 4px 4px rgba(0,0,0,.47);position:relative;z-index:1}
+.glass{grid-column:2;grid-row:1/4;position:relative;z-index:2;align-self:start;margin-top:clamp(8px,4vh,48px)}
+.glass img{height:clamp(420px,76vh,720px);width:auto;opacity:.93;filter:drop-shadow(18px -18px 0 rgba(0,0,0,.25))}
+.caphe{grid-column:3;grid-row:2;margin:clamp(-40px,-2vh,0px) 0 0 -0.3em;font:italic 400 clamp(72px,8.4vw,128px)/1 "Crimson Text",Georgia,serif;position:relative;z-index:3}
+.caphe span{display:block}.caphe span:first-child{text-shadow:0 4px 4px rgba(0,0,0,.47)}.caphe span+span{padding-left:.4em}
+.pitch{grid-column:3;grid-row:3;align-self:end;justify-self:end;text-align:right;max-width:520px}
+.pitch p{margin:0 0 22px;font-weight:800;font-size:clamp(16px,1.31vw,20px);line-height:1;letter-spacing:.07em;color:rgba(0,0,0,.65)}
+.ctas{display:flex;gap:clamp(20px,2.4vw,36px);align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.link{font-weight:800;font-size:16px;letter-spacing:.04em;text-underline-offset:4px;padding:10px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:57px;min-width:217px;padding:15px 24px;background:var(--green);color:#fff5e0;text-decoration:none;font-weight:600;font-size:16px;line-height:20px;border-radius:3px;box-shadow:inset 8px 4px 11.4px 3px rgba(0,0,0,.3);transition:background .2s}
+.btn:hover{background:var(--green-hi)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--logo);outline-offset:3px}
+.info{grid-column:1;grid-row:3;align-self:end;font-weight:800;font-size:clamp(16px,1.31vw,20px);letter-spacing:.07em;line-height:1;color:rgba(0,0,0,.65);padding-left:clamp(0px,2vw,36px);font-style:normal}
+.info u{text-underline-offset:4px;display:inline-block;margin-bottom:20px}
+
+/* bands below the hero */
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h2{font:italic 400 clamp(48px,6vw,88px)/1 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{font-size:17px;max-width:60ch;margin:0;color:var(--soft)}
+.note{font-size:13px;color:var(--soft);opacity:.8;margin-top:28px}
+
+.menu{background:var(--bg2)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:48px}
+.cols h3{font:700 14px/1 Inter,sans-serif;letter-spacing:.06em;margin:0 0 6px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item b{font-weight:600;font-size:17px}.item i{font-style:normal;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.item small{grid-column:1/-1;font-size:14px;color:var(--soft)}
+
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.photo{aspect-ratio:4/5;background:linear-gradient(160deg,#7d6a58,#3b2e24);display:grid;place-items:end start;padding:18px;color:#efe6da;font-size:13px;position:relative;overflow:hidden}
+
+.photo span{position:relative}
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline}
+.steps b{font:italic 400 32px/1 "Instrument Serif",serif;min-width:1.6em}
+
+.visit{background:var(--green);color:#f3f1ea;--soft:#cfd3c7}
+.visit .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px);align-items:start}
+.visit h2{grid-column:1/-1}
+.visit h3{font-size:14px;letter-spacing:.06em;margin:0 0 10px;font-weight:700}
+.visit p{margin:0;font-size:18px;line-height:1.4}
+.visit .btn{background:#f3f1ea;color:var(--green);margin-top:20px}.visit .btn:hover{background:#fff}
+.visit a:focus-visible{outline-color:#f3f1ea}
+
+footer{padding:40px max(5vw,16px);display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;font-size:14px}
+footer .brand{display:flex;align-items:center;gap:14px;font-weight:700}
+footer ul{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;margin:0;padding:0}
+footer a{text-decoration:none;padding:8px 0;display:inline-block}footer a:hover{text-decoration:underline}
+
+@media (prefers-reduced-motion:no-preference){
+  .glass{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(40px)}}
+}
+
+/* tablet: tighten the composition */
+@media (max-width:1000px){
+  .top{grid-template-columns:auto 1fr}
+  .wordmark{display:none}
+  .glass img{height:clamp(380px,62vh,560px)}
+  .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+/* phone: stack as headline, glass, pitch, info */
+@media (max-width:700px){
+  .logo{width:44px}
+  nav ul{gap:18px}nav a{font-size:15px}
+  .stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;gap:0;padding-top:8px}
+  .say{grid-column:1/-1;grid-row:1;justify-self:start;margin:24px 0 0;font-size:clamp(72px,24vw,120px)}
+  .caphe{grid-column:1/-1;grid-row:2;justify-self:end;margin:-.1em 0 0;font-size:clamp(72px,22vw,120px);line-height:1;text-align:right}
+  .glass{grid-column:1/-1;grid-row:3;justify-self:center;margin:-40px 0 0}
+  .glass img{height:min(440px,62vh)}
+  .pitch{grid-column:1/-1;grid-row:4;justify-self:stretch;text-align:left;margin-top:28px}
+  .ctas{justify-content:flex-start}
+  .info{grid-column:1/-1;grid-row:5;padding:28px 0 0}
+  .cols,.about .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
+  .photo{aspect-ratio:4/3}
+}
+</style>
+</head>
+<body>
+
+<header class="hero concrete" id="top">
+  <div class="top">
+    <a href="#top" aria-label="Say Coffee House home"><img class="logo" src="assets/logo.png" alt="Say Coffee House S monogram" width="66" height="84"></a>
+    <a class="wordmark" href="#top">SAY COFFEE HOUSE</a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#visit">Order Online</a></li>
+      <li><a href="#about">About Us</a></li>
+    </ul></nav>
+  </div>
+
+  <div class="stage">
+    <h1 class="say" aria-label="Say cà phê.">SAY</h1>
+    <div class="glass"><img src="assets/glass.webp" alt="Iced Vietnamese coffee with milk in a tall glass" width="290" height="597"></div>
+    <p class="caphe" aria-hidden="true"><span>CÀ</span><span>PHÊ.</span></p>
+    <div class="pitch">
+      <p>Bold phin-dripped coffee, ceremonial-grade matcha, teas, and pastries baked fresh every morning.</p>
+      <div class="ctas">
+        <a class="link" href="#menu">View Menu</a>
+        <a class="btn" href="#visit">GRAB A CÀ PHÊ <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <address class="info">
+      <u>Everyday 8 AM - 4 PM</u><br>
+      2414 Central Ave<br>St. Petersburg, FL 33712
+    </address>
+  </div>
+</header>
+
+<main>
+<section class="band menu" id="menu">
+  <div class="wrap">
+    <h2>The menu</h2>
+    <p class="lede">Slow-dripped through a phin, poured over ice, and paired with something warm from the oven.</p>
+    <div class="cols" id="cols"></div>
+    <p class="note">Sample items and prices for layout. Swap in the real menu.</p>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Coffee, the Vietnamese way</h2>
+      <p class="lede">Say Coffee House brings the slow ritual of the phin filter to Central Ave. Dark-roasted grounds, hot water, and a few minutes of patience, then sweet condensed milk and a glass full of ice.</p>
+      <ol class="steps">
+        <li><b>i.</b><span>Grounds are packed into a small metal phin and set over the glass.</span></li>
+        <li><b>ii.</b><span>Hot water drips through slowly, one strong drop at a time.</span></li>
+        <li><b>iii.</b><span>Stirred into condensed milk and poured over ice. That's cà phê sữa đá.</span></li>
+      </ol>
+    </div>
+    <div class="photo" role="img" aria-label="Photo placeholder"><span>Photo placeholder: phin filter dripping over a glass</span></div>
+  </div>
+</section>
+
+<section class="band visit" id="visit">
+  <div class="wrap">
+    <h2>Come say hi</h2>
+    <div>
+      <h3>HOURS</h3>
+      <p>Every day<br>8 AM to 4 PM</p>
+    </div>
+    <div>
+      <h3>FIND US</h3>
+      <p>2414 Central Ave<br>St. Petersburg, FL 33712</p>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&query=2414+Central+Ave+St.+Petersburg+FL+33712">Get directions</a>
+    </div>
+    <div>
+      <h3>ORDER AHEAD</h3>
+      <p>Skip the line and pick up at the counter.</p>
+      <a class="btn" href="#visit">ORDER ONLINE <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="concrete" style="color-scheme:light;background:#868586 url(assets/hero-bg.webp) center/cover;color:var(--ink)">
+  <div class="brand"><img class="logo" src="assets/logo.png" alt="" width="66" height="84" style="width:34px">Say Coffee House</div>
+  <ul>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#visit">Order Online</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#">Instagram</a></li>
+  </ul>
+  <span>© 2026 Say Coffee House</span>
+</footer>
+
+<script>
+{
+  const menu=[
+    ["CÀ PHÊ",[
+      ["Cà phê sữa đá","Phin coffee, condensed milk, ice","$5.50"],
+      ["Bạc xỉu","Milk-forward, a whisper of coffee","$5.75"],
+      ["Cà phê muối","Salted cream over black phin coffee","$6.25"],
+      ["Cà phê đen","Straight phin, hot or iced","$4.50"]]],
+    ["MATCHA & TEA",[
+      ["Ceremonial matcha latte","Whisked to order, oat or whole milk","$6.50"],
+      ["Coconut matcha","Matcha over coconut cream","$6.75"],
+      ["Jasmine milk tea","Floral, lightly sweet","$5.50"],
+      ["Lotus tea","Hot pot for one","$4.75"]]],
+    ["BAKED DAILY",[
+      ["Pandan croissant","Laminated, pandan custard","$4.75"],
+      ["Bánh mì","Pâté, pickled carrot, cilantro","$9.50"],
+      ["Coffee banana bread","A thick slice, toasted","$4.25"],
+      ["Sesame cookie","Brown butter, black sesame","$3.25"]]]
+  ];
+  document.getElementById('cols').innerHTML=menu.map(([h,items])=>
+    `<div><h3>${h}</h3>${items.map(([n,d,p])=>`<div class="item"><b>${n}</b><i>${p}</i><small>${d}</small></div>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
