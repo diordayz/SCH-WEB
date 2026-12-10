@@ -46,7 +46,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .glass img{height:clamp(420px,76vh,720px);width:auto;opacity:.93;filter:drop-shadow(18px -18px 0 rgba(0,0,0,.25))}
 .caphe{grid-column:3;grid-row:2;margin:clamp(-40px,-2vh,0px) 0 0 -0.3em;font:italic 400 clamp(72px,8.4vw,128px)/1 "Crimson Text",Georgia,serif;letter-spacing:-.03em;position:relative}
 .caphe span{display:block;position:relative;z-index:3}.caphe span:first-child{z-index:1;margin-left:.24em}.caphe span+span{padding-left:.78em}
-.pitch{grid-column:3;grid-row:3;align-self:start;margin-top:-40px;justify-self:end;text-align:right;max-width:520px}
+.pitch{grid-column:3;grid-row:3;align-self:start;margin-top:-50px;justify-self:end;text-align:right;max-width:520px}
 .pitch p{display:flex;flex-direction:column;justify-content:flex-end;width:min(519px,100%);min-height:85px;margin:0 0 22px auto;text-align:right;font-family:Inter,sans-serif;font-size:15px;font-style:normal;font-weight:800;line-height:100%;letter-spacing:1.4px;color:rgba(0,0,0,.65)}
 .ctas{display:flex;gap:clamp(20px,2.4vw,36px);align-items:center;justify-content:flex-end;flex-wrap:wrap}
 .link{font-weight:800;font-size:16px;letter-spacing:.04em;text-underline-offset:4px;padding:10px 0}
