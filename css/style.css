@@ -101,23 +101,8 @@ footer a{text-decoration:none;padding:8px 0;display:inline-block}footer a:hover{
   .glass img{height:clamp(380px,62vh,560px)}
   .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
-/* phone: stack as headline, glass, pitch, info */
-@media (max-width:700px){
-  .logo{width:25px}
-  .top{grid-template-columns:auto 1fr;row-gap:4px}.wordmark{justify-self:start}.top nav{grid-column:1/-1}.top nav ul{justify-content:flex-start}
-  nav ul{gap:18px}nav a{font-size:15px}
-  .stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;gap:0;padding-top:8px}
-  .say{grid-column:1/-1;grid-row:1;justify-self:start;margin:24px 0 0;font-size:clamp(72px,24vw,120px)}
-  .caphe{grid-column:1/-1;grid-row:2;justify-self:end;margin:-.1em 0 0;font-size:clamp(72px,22vw,120px);line-height:1;text-align:left}
-  .glass{grid-column:1/-1;grid-row:3;justify-self:center;margin:-40px 0 0}
-  .glass img{height:min(440px,62vh)}
-  .pitch{grid-column:1/-1;grid-row:4;justify-self:stretch;text-align:left;margin-top:28px}
-  .pitch p{text-align:left;margin-left:0;min-height:0}
-  .ctas{justify-content:flex-start}
-  .info{grid-column:1/-1;grid-row:5;padding:28px 0 0}
-  .cols,.about .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
-  .photo{aspect-ratio:4/3}
-}
+/* phone (700px and under) is a separate view: css/mobile.css */
+.m{display:none}
 .hero{--ink:#000;--soft:#000;color:#000}
 .pitch .link{color:rgba(0,0,0,.65);font-size:15px}
 .pitch .btn{display:flex;box-sizing:border-box;width:217.216px;height:56.589px;min-width:0;min-height:0;padding:15px 24px;justify-content:center;align-items:center;border-radius:3px;background:#2F3B2A;box-shadow:8px 4px 11.4px 3px rgba(0,0,0,.30) inset;white-space:nowrap}

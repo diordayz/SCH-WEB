@@ -2,15 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Say Coffee House</title>
 <meta name="claude:search" content="Landing page for Say Coffee House, a Vietnamese cafe in St. Petersburg, Florida. A grey concrete-textured hero with a big iced coffee, the words Say Cà Phê, hours and an order button, followed by a menu, an about section, visiting info and a footer. Looks like a modern minimalist cafe website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=Crimson+Text:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..900;1,900&family=Instrument+Serif:ital@0;1&family=Crimson+Text:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css" media="(max-width:700px)">
 </head>
 <body>
+
+<!-- phone view (700px and under): three screens, switched by js/mobile.js -->
+<div class="m" id="m" data-view="home">
+  <header class="m-bar">
+    <a class="m-logo" href="#top" aria-label="Say Coffee House home"><img src="assets/mobile/logo.webp" alt=""></a>
+    <a class="m-wordmark" href="#top">SAY COFFEE HOUSE</a>
+    <div class="m-pop" id="m-pop">
+      <div class="m-pop-bg"></div>
+      <button class="m-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="m-links"><i></i><i></i><i></i></button>
+      <nav class="m-links" id="m-links" aria-label="Main">
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <span>Contact</span>
+      </nav>
+    </div>
+  </header>
+
+  <section class="m-view m-home" data-screen="home">
+    <div class="m-canvas">
+      <h1 aria-label="Say cà phê.">
+        <span class="m-phe" aria-hidden="true"><span>P</span><span>H</span><span>Ê.</span></span>
+        <img class="m-drink" src="assets/mobile/hero-drink.webp" alt="" fetchpriority="high">
+        <span class="m-ca" aria-hidden="true"><span>C</span><span>À</span></span>
+        <span class="m-say" aria-hidden="true">SAY</span>
+      </h1>
+      <p class="m-pitch">A modern coffee shop specializing in Vietnamese coffee, premium matcha, handcrafted beverages, and freshly prepared bites.</p>
+      <p class="m-hours">Open daily: 8 AM - 4 PM</p>
+      <a class="m-cta" href="#menu">GRAB A CÀ PHÊ →</a>
+    </div>
+  </section>
+
+  <section class="m-view m-menu" data-screen="menu">
+    <div class="m-menu-head">
+      <h2>MENU</h2>
+      <address>2414 Central Ave<br>St. Petersburg, FL 33712</address>
+    </div>
+    <div class="m-tabs" role="group" aria-label="Filter the menu"></div>
+    <ul class="m-grid" aria-live="polite"></ul>
+  </section>
+
+  <section class="m-view m-about" data-screen="about">
+    <div class="m-canvas">
+      <h2 class="m-banner"><span>Our</span> <em>Story</em></h2>
+      <div class="m-story">
+        <p>We’re a Vietnamese coffee house on Central Avenue in St. Pete’s Grand Central District.</p>
+        <p>Our beans are imported from specially picked local farms in Vietnam.</p>
+        <p><strong>Say</strong> is Vietnamese for obsessed.&nbsp;</p>
+        <p>“It means you drink it so much that you’re obsessed with it”&nbsp;<br><cite>- Haley Huynh</cite></p>
+      </div>
+      <img class="m-photo m-photo-counter" src="assets/mobile/about-counter.webp" alt="Cafe counter under pendant lamps">
+      <img class="m-photo m-photo-barista" src="assets/mobile/about-barista.webp" alt="Barista working behind the counter">
+      <img class="m-photo m-photo-interior" src="assets/mobile/about-interior.webp" alt="Dim concrete cafe interior with tables">
+    </div>
+  </section>
+</div>
+
+<!-- desktop view -->
+<div class="d">
 
 <header class="hero concrete" id="top">
   <div class="top">
@@ -97,7 +156,9 @@
   </ul>
   <span>© 2026 Say Coffee House</span>
 </footer>
+</div>
 
 <script src="js/main.js" defer></script>
+<script src="js/mobile.js" defer></script>
 </body>
 </html>
