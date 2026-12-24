@@ -35,8 +35,8 @@
 .h-info span{letter-spacing:.0175em} /* Figma's Inter has a wider 1 than the web font */
 .h-info u{text-underline-position:from-font;text-decoration-thickness:from-font;text-decoration-skip-ink:none}
 .h-pitch{--x:896.7;--y:537;--w:501;--h:60;font-weight:800;font-size:calc(20*var(--u));line-height:1;letter-spacing:.07em;text-align:right;color:rgba(0,0,0,.65)}
-.hero .h-cta{--x:945;--y:647;--w:234;--h:46;display:flex;align-items:center;justify-content:center;border-radius:calc(3*var(--u));background:var(--green);color:#fff5e0;font-weight:600;font-size:calc(16*var(--u));line-height:1;white-space:nowrap;box-shadow:inset calc(8*var(--u)) calc(4*var(--u)) calc(11.4*var(--u)) calc(3*var(--u)) rgba(0,0,0,.3);transition:background .2s}
-.hero .h-cta:hover{background:var(--green-hi)}
+.hero .h-cta{--x:945;--y:647;--w:234;--h:46;display:flex;align-items:center;justify-content:center;border-radius:calc(3*var(--u));background:#183a29;color:#fff5e0;font-weight:600;font-size:calc(16*var(--u));line-height:1;white-space:nowrap;box-shadow:inset calc(8*var(--u)) calc(4*var(--u)) calc(11.4*var(--u)) calc(3*var(--u)) rgba(0,0,0,.3);transition:background .2s}
+.hero .h-cta:hover{background:#24513a}
 
 /* small windows and tablets: Figma's sizes would be too small to read or tap */
 @media (max-width:1100px){
