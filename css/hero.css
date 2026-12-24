@@ -23,7 +23,7 @@
 
 /* headline */
 .hero h1>span{white-space:nowrap}
-.h-phe,.h-ca{font:italic 400 calc(128*var(--u))/1 "Crimson Text",Georgia,serif;letter-spacing:-.03em;text-align:center}
+.h-phe,.h-ca{color:#183a29;font:italic 400 calc(128*var(--u))/1 "Crimson Text",Georgia,serif;letter-spacing:-.03em;text-align:center}
 .h-phe{--x:915.8;--y:411.2;--w:252;--h:123}
 .h-ca{--x:839.2;--y:296.6;--w:208;--h:112}
 .h-say{--x:403;--y:206.6;--w:318;--h:155;font-weight:800;font-size:calc(130*var(--u));line-height:calc(100*var(--u));letter-spacing:-.035em}
