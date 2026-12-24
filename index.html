@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..900;1,900&family=Instrument+Serif:ital@0;1&family=Crimson+Text:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/hero.css" media="(min-width:700.02px)">
 <link rel="stylesheet" href="css/mobile.css" media="(max-width:700px)">
 </head>
 <body>
@@ -71,32 +72,25 @@
 <!-- desktop view -->
 <div class="d">
 
-<header class="hero concrete" id="top">
-  <div class="top">
-    <a href="#top" aria-label="Say Coffee House home"><img class="logo" src="assets/logo.png" alt="Say Coffee House S monogram" width="40" height="60"></a>
-    <a class="wordmark" href="#top">SAY COFFEE HOUSE</a>
-    <nav aria-label="Main"><ul>
-      <li><a href="#menu">Menu</a></li>
-      <li><a href="#visit">Order Online</a></li>
-      <li><a href="#about">About Us</a></li>
-    </ul></nav>
-  </div>
-
-  <div class="stage">
-    <h1 class="say" aria-label="Say cà phê.">SAY</h1>
-    <div class="glass"><img src="assets/glass.webp" alt="Iced Vietnamese coffee with milk in a tall glass" width="290" height="597"></div>
-    <p class="caphe" aria-hidden="true"><span>CÀ</span><span>PHÊ.</span></p>
-    <div class="pitch">
-      <p>Bold phin-dripped coffee, ceremonial-grade matcha, teas, and pastries baked fresh every morning.</p>
-      <div class="ctas">
-        <a class="link" href="#menu">View Menu</a>
-        <a class="btn" href="#visit">GRAB A CÀ PHÊ <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-    <address class="info">
-      <u>Everyday 8 AM - 4 PM</u><br>
-      2414 Central Ave<br>St. Petersburg, FL 33712
-    </address>
+<!-- hero: built from the Figma frame "Draft 4 hero" (1524 x 798), see css/hero.css -->
+<header class="hero" id="top">
+  <div class="hero-canvas">
+    <a class="h-logo" href="#top" aria-label="Say Coffee House home"><img src="assets/desktop/logo.webp" alt=""></a>
+    <a class="h-wordmark" href="#top">SAY COFFEE HOUSE</a>
+    <nav class="h-nav" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#visit">Order Online</a>
+      <a href="#about">About Us</a>
+    </nav>
+    <h1 aria-label="Say cà phê.">
+      <span class="h-phe" aria-hidden="true">PHÊ.</span>
+      <span class="h-ca" aria-hidden="true">CÀ</span>
+      <span class="h-say" aria-hidden="true">SAY</span>
+    </h1>
+    <img class="h-drink" src="assets/mobile/hero-drink.webp" alt="Iced Vietnamese coffee with milk in a tall glass" width="479" height="975" fetchpriority="high">
+    <address class="h-info">Everyday <u>8 AM - 4 PM</u><br><br><span>2414</span> Central Ave<br>St. Petersburg, FL<br><span>33712</span></address>
+    <p class="h-pitch">Bold phin-dripped coffee, ceremonial-grade matcha, teas, and pastries baked fresh every morning.</p>
+    <a class="h-cta" href="#menu">GRAB A CÀ PHÊ →</a>
   </div>
 </header>
 
