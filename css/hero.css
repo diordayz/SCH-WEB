@@ -27,7 +27,7 @@
 .h-phe{--x:915.8;--y:411.2;--w:252;--h:123}
 .h-ca{--x:839.2;--y:296.6;--w:208;--h:112}
 .h-say{--x:403;--y:206.6;--w:318;--h:155;font-weight:800;font-size:calc(130*var(--u));line-height:calc(100*var(--u));letter-spacing:-.035em}
-.h-ca,.h-say{text-shadow:0 calc(4*var(--u)) calc(4*var(--u)) rgba(0,0,0,.47)}
+.h-say{text-shadow:0 calc(4*var(--u)) calc(4*var(--u)) rgba(0,0,0,.47)}
 .h-drink{--x:552.6;--y:152;--w:420;--h:494.72;object-fit:contain;opacity:.93;filter:drop-shadow(calc(18*var(--u)) calc(-18*var(--u)) 0 rgba(0,0,0,.25));pointer-events:none}
 
 /* hours, pitch, button */
